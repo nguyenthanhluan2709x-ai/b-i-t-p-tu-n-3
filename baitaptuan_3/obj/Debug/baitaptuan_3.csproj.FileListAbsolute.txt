@@ -1,0 +1,10 @@
+C:\Users\admin\Documents\C#\baitaptuan_3\baitaptuan_3\obj\Debug\baitaptuan_3.csproj.AssemblyReference.cache
+C:\Users\admin\Documents\C#\baitaptuan_3\baitaptuan_3\obj\Debug\baitaptuan_3.Frm_NhapDL.resources
+C:\Users\admin\Documents\C#\baitaptuan_3\baitaptuan_3\obj\Debug\baitaptuan_3.Properties.Resources.resources
+C:\Users\admin\Documents\C#\baitaptuan_3\baitaptuan_3\obj\Debug\baitaptuan_3.csproj.GenerateResource.cache
+C:\Users\admin\Documents\C#\baitaptuan_3\baitaptuan_3\obj\Debug\baitaptuan_3.csproj.CoreCompileInputs.cache
+C:\Users\admin\Documents\C#\baitaptuan_3\baitaptuan_3\bin\Debug\baitaptuan_3.exe.config
+C:\Users\admin\Documents\C#\baitaptuan_3\baitaptuan_3\bin\Debug\baitaptuan_3.exe
+C:\Users\admin\Documents\C#\baitaptuan_3\baitaptuan_3\bin\Debug\baitaptuan_3.pdb
+C:\Users\admin\Documents\C#\baitaptuan_3\baitaptuan_3\obj\Debug\baitaptuan_3.exe
+C:\Users\admin\Documents\C#\baitaptuan_3\baitaptuan_3\obj\Debug\baitaptuan_3.pdb
